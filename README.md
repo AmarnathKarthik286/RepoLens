@@ -560,6 +560,95 @@ Summarize the repository.
 
 ---
 
+## 🚀 Roadmap
+
+RepoLens is functional today, but there are several areas planned for improvement.
+
+### Prompt Engineering
+- Improve the system prompt for more consistent tool usage.
+- Reduce unnecessary reasoning steps.
+- Improve handling of ambiguous repository questions.
+- Better differentiate between implementation facts and documentation.
+
+### Model Selection
+- Evaluate larger-context models to avoid Groq token limitations.
+- Support additional providers (OpenAI, Anthropic, Gemini, etc.).
+- Automatic model fallback when context exceeds limits.
+- Cost-aware provider selection.
+
+### Retrieval Pipeline
+- Multi-step retrieval instead of a single search.
+- Query decomposition for complex questions.
+- Adaptive retrieval based on repository size.
+- Better use of both lexical and semantic search.
+
+### Search & Reranking
+- Improve hybrid search scoring.
+- Add reranking using cross-encoder models.
+- Better chunk selection.
+- Reduce duplicate retrieved chunks.
+- Smarter symbol-aware retrieval.
+
+### Citation System
+- Improve citation formatting.
+- Link citations directly to repository files.
+- Better line-range precision.
+- Group citations for related evidence.
+
+### Repository Analysis
+- Better language support.
+- More accurate symbol extraction.
+- Dependency graph generation.
+- Call graph visualization.
+- Architecture summaries.
+- Repository statistics dashboard.
+
+### Code Quality Analysis
+- Stronger complexity analysis.
+- Security scanning improvements.
+- Dead code detection.
+- Dependency risk analysis.
+- Duplicate code detection.
+
+### Performance
+- Faster indexing.
+- Incremental index updates.
+- Parallel repository scanning.
+- Better caching.
+- Lower memory usage for large repositories.
+
+### Testing
+- Higher unit test coverage.
+- Integration tests.
+- End-to-end agent tests.
+- Regression tests for retrieval quality.
+- Benchmark repositories.
+
+### Documentation
+- API documentation.
+- Architecture diagrams.
+- Developer guide.
+- Contribution guide.
+- Example repositories.
+
+### Packaging & Release
+- PyPI publishing.
+- Docker image.
+- GitHub Actions CI/CD.
+- Automated releases.
+- Versioned changelog.
+
+### Future Ideas
+- VS Code extension.
+- Web interface.
+- Multi-repository search.
+- Repository comparison.
+- Git history awareness.
+- Pull request analysis.
+- Codebase visualization.
+- Conversation memory across questions.
+- Streaming responses.
+
 # Contributing
 
 Contributions are welcome.
