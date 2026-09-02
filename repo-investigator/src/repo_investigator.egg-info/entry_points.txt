@@ -1,0 +1,2 @@
+[console_scripts]
+repo-investigator = repo_investigator.cli:main
