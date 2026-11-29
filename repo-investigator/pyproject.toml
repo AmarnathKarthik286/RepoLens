@@ -15,6 +15,7 @@ dependencies = [
   "langchain>=1.3.18,<2",
   "langchain-groq>=0.3",
   "langchain-ollama>=0.3",
+  "langchain-google-genai>=4.0,<5",
   "fastembed>=0.8,<1",
   "tree-sitter-language-pack>=1.15.8,<2",
   "pathspec>=0.12,<1",
@@ -33,12 +34,16 @@ dev = [
 
 [project.scripts]
 repo-investigator = "repo_investigator.cli:main"
+repo-investigator-web = "repo_investigator.web:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+repo_investigator = ["web_ui/*.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
